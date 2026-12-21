@@ -1,0 +1,21 @@
+{
+  "name": "AULA_14",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "servidor": "npm run build && live-server --open=app",
+    "build": "tsc",
+    "compilar": "tsc -w",
+    "start": "npm run build && concurrently \"npm run compilar\" \"live-server --open=app\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^3.4.0",
+    "live-server": "^1.2.1",
+    "typescript": "^5.9.3"
+  }
+}

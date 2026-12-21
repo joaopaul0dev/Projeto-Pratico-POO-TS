@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cadastro de livros</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container py-4">
+        <h1 class="mb-4">Cadastro de livros</h1>
+
+        <div class="row g-4">
+            <section class="col-12 col-lg-4" aria-labelledby="form-title">
+                <div class="card">
+                    <div class="card-body">
+                        <h2 class="h5 card-title mb-3" id="form-title">Cadastrar livro</h2>
+                        <form class="form" novalidate>
+                            <div class="mb-3">
+                                <label class="form-label" for="titulo">Título</label>
+                                <input class="form-control" type="text" id="titulo" name="titulo" maxlength="120" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="autor">Autor(a)</label>
+                                <input class="form-control" type="text" id="autor" name="autor" maxlength="100" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="editora">Editora</label>
+                                <input class="form-control" type="text" id="editora" name="editora" maxlength="100" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label" for="ano">Ano de publicação</label>
+                                <input class="form-control" type="number" id="ano" name="ano" min="1" step="1" required>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-primary" id="botao-submit" type="submit">Cadastrar</button>
+                                <button class="btn btn-outline-secondary" id="cancelar-edicao" type="button" hidden>Cancelar</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <section class="col-12 col-lg-8" aria-labelledby="collection-title">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                            <h2 class="h5 card-title mb-0" id="collection-title">Livros cadastrados</h2>
+                            <span class="badge text-bg-secondary" id="contador" aria-live="polite">0 livros</span>
+                        </div>
+                        <label class="visually-hidden" for="busca">Buscar livros</label>
+                        <input class="form-control mb-3" type="search" id="busca" placeholder="Buscar por título, autor ou editora..." autocomplete="off">
+                        <p class="status-message text-success mb-2" id="mensagem" role="status" aria-live="polite"></p>
+                        <div id="livrosview"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="lib/system.js"></script>
+    <script>
+        System.defaultJSExtensions = true;
+        System.import('js/app.js').catch(err => console.error(err));
+    </script>
+</body>
+</html>
