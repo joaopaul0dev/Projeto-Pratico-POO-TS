@@ -2,8 +2,6 @@
 
 Aplicação web simples para cadastrar e organizar uma coleção pessoal de livros.
 
-![Tela do cadastro de livros](docs/site.png)
-
 ## Funcionalidades
 
 - Cadastrar livros com título, autor(a), editora e ano de publicação.
@@ -13,6 +11,8 @@ Aplicação web simples para cadastrar e organizar uma coleção pessoal de livr
 - Salvar os dados no `localStorage` do navegador, mantendo a coleção após recarregar a página.
 
 Os dados ficam armazenados somente no navegador e dispositivo usados. Não há servidor ou sincronização entre dispositivos. O Bootstrap é carregado por CDN, então a página precisa de conexão com a internet para aplicar seus estilos.
+
+![Tela do cadastro de livros](docs/site.png)
 
 ## Como executar
 
